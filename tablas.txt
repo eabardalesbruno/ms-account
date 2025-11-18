@@ -1,0 +1,5 @@
+gender
+user_type
+user_client
+country
+document_tyoe

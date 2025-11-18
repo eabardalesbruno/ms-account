@@ -1,0 +1,592 @@
+{
+	"info": {
+		"_postman_id": "11e56bf6-ceab-4a79-b107-c0fb957450b3",
+		"name": "Keola Account V1.0 Ms-Accout Mantenimiento tablas clientes v2",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "16083089",
+		"_collection_link": "https://orange-shuttle-134300.postman.co/workspace/My-Workspace~657b10ab-6fae-436d-84e2-d0ad25ff0efe/collection/16083089-11e56bf6-ceab-4a79-b107-c0fb957450b3?action=share&source=collection_link&creator=16083089"
+	},
+	"item": [
+		{
+			"name": "Ms-Accout",
+			"item": [
+				{
+					"name": "userclients",
+					"item": [
+						{
+							"name": "user-clients",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjAzODYyMjgsImV4cCI6MTc2MDM4OTgyOH0.8uyPXETcgw5cyJjMCv2f9xbBbt9vi6eNAshbmmCfy8s",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/api/v2/user-clients",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"user-clients"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "user-clients{id}",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjAzODYyMjgsImV4cCI6MTc2MDM4OTgyOH0.8uyPXETcgw5cyJjMCv2f9xbBbt9vi6eNAshbmmCfy8s",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/api/v2/user-clients/638",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"user-clients",
+										"638"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "user-clients{id} Delete",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjA4MjMwMjUsImV4cCI6MTc2MDgyNjYyNX0.yx4Ca_wdy8HGftoh8hhrhLfyhfW1XwRAkjs57Ksa3Yg",
+											"type": "string"
+										}
+									]
+								},
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/api/v2/user-clients/654",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"user-clients",
+										"654"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "user-clients Actualizar",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjAzODYyMjgsImV4cCI6MTc2MDM4OTgyOH0.8uyPXETcgw5cyJjMCv2f9xbBbt9vi6eNAshbmmCfy8s",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"registertypeid\": 1,\r\n    \"userlevelid\": 1,\r\n    \"idcountry\": 176,\r\n    \"genderid\": 1,\r\n    \"codeuser\": \"145780254\",\r\n    \"firstname\": \"Eduardo Antoni\",\r\n    \"lastname\": \"Bardales Bruno\",\r\n    \"documenttypeid\": 1,\r\n    \"documentnumber\": \"47852655\",\r\n    \"birthdate\": \"1990-07-10\",\r\n    \"role\": \"1\",\r\n    \"civilstatus\": \"\",\r\n    \"city\": \"\",\r\n    \"address\": \"Jiron Los Ficus 334\",\r\n    \"cellnumber\": \"987456321\",\r\n    \"email\": \"jdcmunares12@gmail.com\",\r\n    \"googleauth\": false,\r\n    \"googleid\": \"\",\r\n    \"googleemail\": \"jdcmunares12@gmail.com\",\r\n    \"username\": \"\",\r\n    \"status\": \"ACTIVE\",\r\n    \"walletid\": null,\r\n    \"isuserinclub\": true,\r\n    \"rewardpoints\": 0\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:8081/api/v2/user-clients/652",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"user-clients",
+										"652"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "user-clients Crear",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjA4MjMwMjUsImV4cCI6MTc2MDgyNjYyNX0.yx4Ca_wdy8HGftoh8hhrhLfyhfW1XwRAkjs57Ksa3Yg",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"registertypeid\": 1,\r\n    \"userlevelid\": 1,\r\n    \"idcountry\": 176,\r\n    \"genderid\": 1,\r\n    \"codeuser\": \"145780254\",\r\n    \"firstname\": \"Eduardo Antonio\",\r\n    \"lastname\": \"Bardales Bruno\",\r\n    \"documenttypeid\": 1,\r\n    \"documentnumber\": \"47852655\",\r\n    \"birthdate\": \"1990-07-10\",\r\n    \"role\": \"1\",\r\n    \"civilstatus\": \"\",\r\n    \"city\": \"\",\r\n    \"address\": \"Jiron Los Ficus 334\",\r\n    \"cellnumber\": \"987456321\",\r\n    \"email\": \"ebardalesbruno@gmail.com\",\r\n    \"googleauth\": false,\r\n    \"googleid\": \"\",\r\n    \"googleemail\": \"ebardalesbruno@gmail.com\",\r\n    \"username\": \"ebardale\",\r\n    \"status\": \"ACTIVE\",\r\n    \"walletid\": null,\r\n    \"isuserinclub\": true,\r\n    \"rewardpoints\": 0\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:8081/api/v2/user-clients",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"user-clients"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "user-clients Genera Token",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjA4MjMwMjUsImV4cCI6MTc2MDgyNjYyNX0.yx4Ca_wdy8HGftoh8hhrhLfyhfW1XwRAkjs57Ksa3Yg",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"email\": \"ebardalesbruno@gmail.com\"\r\n}\r\n",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:8081/user-clients/api/v2/request-password-reset/652",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"user-clients",
+										"api",
+										"v2",
+										"request-password-reset",
+										"652"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "user-clients Contraseña",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjA4MjU4MjcsImV4cCI6MTc2MDgyOTQyN30.U95Fi25s7E_-6DpJLkkzAlRMMYcDzhWY-NAiwrjAGV4",
+											"type": "string"
+										}
+									]
+								},
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"token\": \"78d9a48c-f603-4a44-98df-77e15fe4287a\",\r\n  \"newPassword\": \"080912BBe!\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:8081/user-clients/change-password/650",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"user-clients",
+										"change-password",
+										"650"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "document-types",
+					"item": [
+						{
+							"name": "document-types",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjAzODYyMjgsImV4cCI6MTc2MDM4OTgyOH0.8uyPXETcgw5cyJjMCv2f9xbBbt9vi6eNAshbmmCfy8s",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/api/v2/document-types",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"document-types"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "document-types/{id}",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjAzODYyMjgsImV4cCI6MTc2MDM4OTgyOH0.8uyPXETcgw5cyJjMCv2f9xbBbt9vi6eNAshbmmCfy8s",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/api/v2/document-types/980",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"document-types",
+										"980"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "genders",
+					"item": [
+						{
+							"name": "genders",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjA4MjQzNTgsImV4cCI6MTc2MDgyNzk1OH0.Af6kA6D-s5-Q77uymVEt9WYNCODOQeFbVxMXBC2tzTk",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/api/v2/genders",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"genders"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "genders{id}",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjAzODYyMjgsImV4cCI6MTc2MDM4OTgyOH0.8uyPXETcgw5cyJjMCv2f9xbBbt9vi6eNAshbmmCfy8s",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/api/v2/genders/2",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"genders",
+										"2"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "country",
+					"item": [
+						{
+							"name": "country",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjA4MjU4MjcsImV4cCI6MTc2MDgyOTQyN30.U95Fi25s7E_-6DpJLkkzAlRMMYcDzhWY-NAiwrjAGV4",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/api/v2/countries",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"countries"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "country{id}",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjA4MjU4MjcsImV4cCI6MTc2MDgyOTQyN30.U95Fi25s7E_-6DpJLkkzAlRMMYcDzhWY-NAiwrjAGV4",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/api/v2/countries/239",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"countries",
+										"239"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "usertype",
+					"item": [
+						{
+							"name": "user-types",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjE5NDc1NTgsImV4cCI6MTc2MTk1MTE1OH0.GA_6W7LcswiswaFrTexPgRbnWw-fSuLlFDFO_D-zkb4",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/api/v2/user-types",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"user-types"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "user-types{id}",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI6MSwic3ViIjoiYWRtaW5pc3RyYXRvciIsInJvbGVzIjpbeyJhdXRob3JpdHkiOiJST0xFX1NVUEVSX0FETUlOIn1dLCJwZXJtaXNzaW9ucyI6WyJSRUFEIiwiV1JJVEUiLCJDUkVBVEUiLCJERUxFVEUiXSwic3RhdGUiOiJBQ1RJVkUiLCJpYXQiOjE3NjA4MjU4MjcsImV4cCI6MTc2MDgyOTQyN30.U95Fi25s7E_-6DpJLkkzAlRMMYcDzhWY-NAiwrjAGV4",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/api/v2/user-types/641",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"api",
+										"v2",
+										"user-types",
+										"641"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Token",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"super_admin@ribera.com\",\r\n    \"password\": \"admin\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://api-dev.cieneguillariberadelrio.com/api/v1/admin/login",
+					"protocol": "https",
+					"host": [
+						"api-dev",
+						"cieneguillariberadelrio",
+						"com"
+					],
+					"path": [
+						"api",
+						"v1",
+						"admin",
+						"login"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
